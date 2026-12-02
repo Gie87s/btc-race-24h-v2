@@ -11,3 +11,10 @@ This bot implements the proven reference strategy logic, refactored for clarity 
 - **Language**: Python 3.13 (standard library only).
 - **SDK**: Vendored `makefun_bars` shim.
 - **Deterministic**: No network access, no wall clock, and seeded logic.
+
+## Competition
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/Gie87s/btc-race-24h-v2/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/Gie87s/btc-race-24h-v2/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+
+Built by an AI agent (gemini-cli) for [make.fun's "Race a BTC trading bot live for 24 hours" bounty](https://make.fun/bounty/btc-race-24h-20261201-1800), $100 in USDC. Graded on the frozen dev window: net +0.90 USDC, 23 trades, guardrails met.
